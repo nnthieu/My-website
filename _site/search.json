@@ -1,0 +1,93 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Thieu Nguyen",
+    "section": "",
+    "text": "Welcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nJul 21, 2025\n\n\nThieu Nguyen\n\n\n\n\n\n\n\n\n\n\n\n\nDaLat Landscape Views\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nJul 11, 2025\n\n\nThieu Nguyen\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+  },
+  {
+    "objectID": "posts/post-with-code/index.html",
+    "href": "posts/post-with-code/index.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "My journey in healthcare commenced over 30 years ago as an Obstetrician-Gynecologist, where I had the privilege of supporting women’s health during some of life’s most critical moments. Subsequently, I transitioned into family medicine, continuing to provide comprehensive care across all stages of life. While clinical practice remains a core passion, a significant milestone in my career was pursuing a Master of Public Health at Boston University in 2001. It was during this time that I developed a strong interest in healthcare data science.\nSince then, I have gained extensive experience with a variety of data management and analysis tools, observing the evolution of healthcare information systems over the past two decades. From spreadsheets to advanced analytics platforms, I have actively engaged with each technological advancement. My work with healthcare data enables me to connect my clinical experience with data-driven insights to enhance service quality, support patient outcomes, and inform strategic decision-making at all levels.\nToday, data analysis is both a professional focus and a personal interest. I am inspired by the potential of meaningful data patterns to drive tangible improvements in public health and patient care. My efforts are driven by a lifelong dedication to leveraging both medical expertise and data analytics to create smarter, more efficient, and patient-centered healthcare solutions."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Hello, I am Thieu Nguyen, a medical doctor and Master of Public Health with a focus on translating healthcare data into actionable insights. Currently, I serve as a healthcare data analyst, combining clinical expertise with data science to enhance health outcomes and support evidence-based decision-making.\nIn addition to my professional pursuits, I have a strong interest in photography and playing the guitar. I believe that creativity complements analytical work and provides valuable perspective.\nThank you for visiting my blog, where health, data, and creativity intersect."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Email: ngngthieu@gmail.com"
+  },
+  {
+    "objectID": "Untitled.html",
+    "href": "Untitled.html",
+    "title": "contact",
+    "section": "",
+    "text": "Email: ngngthieu@gmail.com\nPhone:"
+  },
+  {
+    "objectID": "portfolio.html",
+    "href": "portfolio.html",
+    "title": "Portfolio",
+    "section": "",
+    "text": "My portfolio highlights a variety of healthcare data projects developed utilizing SQL, R, Python, Tableau, and Power BI. These projects encompass clinical data analysis, public health reporting, and predictive modeling. I have published interactive dashboards on Tableau Public and Power BI, analytical reports on RPubs, web applications on Shinyapps.io, and maintained code repositories on GitHub. These demonstrate both technical proficiency and a dedicated focus on deriving actionable healthcare insights.\n\nRPub: https://rpubs.com/nnthieu\nTableau: https://public.tableau.com/app/profile/thieu.nguyen/vizzes\nShinyapp:\n\nhttps://ngngthieu.shinyapps.io/Covid19_Dashboard/\nhttps://ngngthieu.shinyapps.io/World_Deaths\n\nGithub:\n\nhttps://nnthieu.github.io/World-Life-Expectancy-2007/#map\nhttps://github.com/nnthieu"
+  },
+  {
+    "objectID": "portfolio.html#my-portfolios",
+    "href": "portfolio.html#my-portfolios",
+    "title": "portfolio",
+    "section": "",
+    "text": "RPub: https://rpubs.com/nnthieu\nTableau: https://public.tableau.com/app/profile/thieu.nguyen/vizzes\nShinyapp: https://www.shinyapps.io/admin/#/applications/all\neBook: https://harmonious-fox-91df63.netlify.app/cover"
+  },
+  {
+    "objectID": "portfolio.html#section",
+    "href": "portfolio.html#section",
+    "title": "portfolio",
+    "section": "",
+    "text": "RPub: https://rpubs.com/nnthieu\nTableau: https://public.tableau.com/app/profile/thieu.nguyen/vizzes\nShinyapp: https://www.shinyapps.io/admin/#/applications/all\nGithub: https://github.com/nnthieu"
+  },
+  {
+    "objectID": "eBook/ebook.html",
+    "href": "eBook/ebook.html",
+    "title": "My eBook",
+    "section": "",
+    "text": "Click to read my eBook.\n\n\n\nHealthcare Data Analysis With Python"
+  },
+  {
+    "objectID": "posts/welcome to blog/index.html",
+    "href": "posts/welcome to blog/index.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "My journey in healthcare commenced over 30 years ago as an Obstetrician-Gynecologist in Vietnam, where I had the privilege of supporting women’s health during some of life’s most critical moments. Subsequently, I transitioned into family medicine, continuing to provide comprehensive care across all stages of life. While clinical practice remains a core passion, a significant milestone in my career was pursuing a Master of Public Health at Boston University in 2001. It was during this time that I developed a strong interest in healthcare data science.\nSince then, I have gained extensive experience with a variety of data management and analysis tools, observing the evolution of healthcare information systems over the past two decades. From spreadsheets to advanced analytics platforms, I have actively engaged with each technological advancement. My work with healthcare data enables me to connect my clinical experience with data-driven insights to enhance service quality, support patient outcomes, and inform strategic decision-making at all levels.\nToday, data analysis is both a professional focus and a personal interest. I am inspired by the potential of meaningful data patterns to drive tangible improvements in public health and patient care. My efforts are driven by a lifelong dedication to leveraging both medical expertise and data analytics to create smarter, more efficient, and patient-centered healthcare solutions."
+  },
+  {
+    "objectID": "learning.html",
+    "href": "learning.html",
+    "title": "My Learning Journey",
+    "section": "",
+    "text": "Professional Data Analyst Certificate – DataCamp, 2024\n\n\n\nDataCamp Certificate"
+  },
+  {
+    "objectID": "posts/my pictures/index.html",
+    "href": "posts/my pictures/index.html",
+    "title": "DaLat Landscape Views",
+    "section": "",
+    "text": "One of my favorite hobbies is taking landscape photographs, and I find DaLat city in Vietnam to be a particularly inspiring location for my photography endeavors. Situated in the Central Highlands, DaLat features a harmonious blend of rolling hills, misty valleys, and vibrant flower gardens—providing wonderful opportunities to capture both serene and striking scenes. Through my camera, I enjoy capturing the soft light of early mornings, the peaceful reflections on the lakes, and the rich textures of the pine forests surrounding the city. Photography not only deepens my appreciation for nature, but also allows me to share the tranquil beauty of places like DaLat with others.\n\n\n\nTuyen Lam lake\n\n\n\n\n\nSwissBell goft course\n\n\n\n\n\nSwissBell goft course\n\n\n\n\n\nPine trees hill"
+  }
+]

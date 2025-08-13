@@ -1,0 +1,7 @@
+---
+title: "My eBook"
+---
+
+Click to read my [eBook](https://harmonious-fox-91df63.netlify.app/cover).
+
+[![Healthcare Data Analysis With Python](/cover.jpg)](https://harmonious-fox-91df63.netlify.app/cover)

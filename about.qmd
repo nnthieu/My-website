@@ -1,0 +1,19 @@
+---
+title: "About"
+image: Thieu.jpg
+about:
+  template: jolla
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/thieu-ngoc-nguyen-35963238/
+    - icon: github
+      text: Github
+      href: https://github.com/nnthieu
+---
+
+Hello, I am Thieu Nguyen, a medical doctor and Master of Public Health with a focus on translating healthcare data into actionable insights. Currently, I serve as a healthcare data analyst, combining clinical expertise with data science to enhance health outcomes and support evidence-based decision-making.
+
+In addition to my professional pursuits, I have a strong interest in photography and playing the guitar. I believe that creativity complements analytical work and provides valuable perspective.
+
+Thank you for visiting my blog, where health, data, and creativity intersect.

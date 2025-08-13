@@ -1,0 +1,21 @@
+---
+title: "Portfolio"
+---
+
+My portfolio highlights a variety of healthcare data projects developed utilizing SQL, R, Python, Tableau, and Power BI. These projects encompass clinical data analysis, public health reporting, and predictive modeling. I have published interactive dashboards on Tableau Public and Power BI, analytical reports on RPubs, web applications on Shinyapps.io, and maintained code repositories on GitHub. These demonstrate both technical proficiency and a dedicated focus on deriving actionable healthcare insights.
+
+-   RPub: <https://rpubs.com/nnthieu>
+
+-   Tableau: <https://public.tableau.com/app/profile/thieu.nguyen/vizzes>
+
+-   Shinyapp:
+
+    -   <https://ngngthieu.shinyapps.io/Covid19_Dashboard/>
+
+    -   <https://ngngthieu.shinyapps.io/World_Deaths>
+
+-   Github:
+
+    -   <https://nnthieu.github.io/World-Life-Expectancy-2007/#map>
+
+    -   <https://github.com/nnthieu>

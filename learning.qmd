@@ -1,0 +1,7 @@
+---
+title: "My Learning Journey"
+---
+
+[Professional Data Analyst Certificate – DataCamp, 2024](https://www.datacamp.com/certificate/DA0025662357527)
+
+[![DataCamp Certificate](datacampcer.jpg)](https://www.datacamp.com/certificate/DA0025662357527)
